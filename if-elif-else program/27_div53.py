@@ -1,0 +1,12 @@
+# write a program Check divisibility by 5 and 3
+
+num = int(input("Enter a number: "))
+
+if num % 5 == 0 and num % 3 == 0:
+    print("Divisible by both 5 and 3")
+elif num % 5 == 0:
+    print("Divisible only by 5")
+elif num % 3 == 0:
+    print("Divisible only by 3")
+else:
+    print("Not divisible by both 5 and 3")
